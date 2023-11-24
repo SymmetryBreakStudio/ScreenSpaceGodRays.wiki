@@ -15,7 +15,7 @@ Made by developers for developers.
 * Unity 2021.3 LTS+
 * URP 10.+
 
-## 🎮 Working platforms
+## 🎮 Supported platforms
 
 * Standalone (Windows, MacOS, Linux)
 * Virtual Reality (Single Pass instanced also supported)
