@@ -20,4 +20,4 @@ First, make sure that the performance issues is actually caused by this asset. Y
 ## No shadows on transparent objects
 Make sure that the ``2D Depth Pre-Pass`` is enabled and is targeting the correct layers. If this doesn't resolve the issue, read below.
 ### For Custom Shaders (for example Spine)
-Unfortunatly, this effect doesn't work out-of-the-box with some custom shaders. The issues that Unity, for unknown reasons, doesn't set the ``_MainTex`` parameter during the execution of the depth pre-pass. You may need to use the ``Mirror Mesh And Material`` Component/Script to create a mirror of that particualar game object, but with your custom shader in place.
+Unfortunatly, this effect doesn't work out-of-the-box with some custom shaders. The issue is that Unity, for unknown reasons, doesn't set the ``_MainTex`` parameter during the execution of the depth pre-pass. You may need to use the ``Mirror Mesh And Material`` Component/Script to create a mirror of that particualar game object, but with your custom shader in place.
