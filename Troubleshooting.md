@@ -1,10 +1,15 @@
-### ☀️Firefly artefacts
-Increase the ``Highlight Softness`` inside the ``Light Source`` component. This will reduce 
+### Firefly artefacts
+Increase the ``Highlight Softness`` inside the ``Light Source`` component. Especially values close to 0.0 may cause this issues. This will make the light appear broader and more dimmed.
 
-### 🪜Steping artefacts
-Increase the amount of beam samples or iterations inside the volumetric light feature, found in your URP renderer asset.
+### Steping artefacts
+Increase the amount of beam samples or iterations inside the Volumetric Light Rendering Feature. Alternativly, reduce the ``Range`` on the indivuall Light Source.
 
-### ⏱️Performance Issues
+### Flickering beams
+Enable ``High Quality Filtering`` inside the Rendering Feature or increase the ``Resolution Scale``. 
+
+Note that if you use 2D Sprites, they likely have no Mip-Mapping enabled which can cause severe flickering. Either enabled it inside the sprites import settings or add the sprite to an [Unity Sprite Atlas](https://docs.unity3d.com/Manual/class-SpriteAtlas.html) (which we genreally recommended), with Mip-Mapping enabled.
+
+### Performance Issues
 > The performance in this asset is generally dependent on the amount of pixels the GPU has to calculate. That includes the intenal resolution, the amount of iterations and samples as well as the rendered area of an light on the screen.
 
 First, make sure that the performance issues is actually caused by this asset. You can do so by using the [Unity profiler](https://docs.unity3d.com/Manual/Profiler.html). 
