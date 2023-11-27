@@ -22,7 +22,7 @@ Parameters:
 
 * `ResolutionScale`: How detailed/sharp light rays are rendered. The higher, the sharper, but more demanding the light rays will be. High GPU performance impact.
 * `ReduceBanding`: Will use 16-Bits per channel for uniform colored lights, to reduce banding artifacts in certain lightening conditions. <i>Low GPU Performance impact.</i>
-* `ReduceFlickering`: 
+* `ReduceFlickering`: Additionally uses a 13-Sample Bicubic downsampling. This massivly reduces the amount of flickering, especially at edges or when using a custom mask. 
 * `ScreenAreaSizeReduction`: How much the asset tries to shrink the area of the light to reduce fillrate. The resulting size is based on this value, the lights intensity and highlight suppression. 0.0 equals physically correct behaviour, at maximal GPU cost. Medium performance impact.
 * `FadeTowardsScreenEdge`: If enabled, any lights will loose intensity towards the screen edge. Use this to prevent abrupt ending of shadows when occluding objects go off-screen.
 * `Enabled`: Enables a render pass that draws all objects in the scene with their depth only. (As a side-effect, in 2D this will improve performance on many platforms, because the GPU can skip occluded pixels.)\n\nSince this asset uses the depth buffer to calculate shadows, you should only disable this feature if you are in 3D or populating the depth buffer otherwise.
