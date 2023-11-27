@@ -1,4 +1,4 @@
-# VolumetricLightSource
+# God Ray Light Source
 `Symmetry Break/Scren Space God Rays/Light Source`
 
 ![grafik](https://github.com/SymmetryBreakStudio/ScreenSpaceGodRays/assets/18037091/d6e54dae-1b7f-4b12-bc99-81f1123e414a)
@@ -14,5 +14,5 @@ Parameters:
 * `ProjectionOffset`: Offset of the light origin. Use this to simulate moving spotlights or a moving light behind a translucent material.
 * `Range`: How far the rays reach into the scene.
 * `Screen Area Reduction Bias`: How aggresive the minimalization of the light area should be. Especially with the use of masking renderer, this values might be increased drastically. Note that there is also a global setting of this, found in the VolumetricLightRenderFeature.cs.
-# VolumetricLightRenderFeature
+# God Ray Render Feature
 
