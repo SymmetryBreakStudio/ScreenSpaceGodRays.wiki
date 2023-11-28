@@ -17,6 +17,7 @@
 ### Advanced
  * `Projection Offset`: Offset of the light origin. Compared to just moving the light source, this won't affect the attenuation. Use this to simulate moving spotlights or a moving light behind a translucent material.
  * `Range`: How far the rays reach into the scene.
+ * `Additional Light Range Cutoff`: How much, additional to the global setting, the light should be reduced in range. Very usefully for masked lights.
 
 ## Screen Space God Ray Render Feature
 
