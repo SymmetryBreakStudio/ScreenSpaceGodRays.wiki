@@ -35,7 +35,7 @@ _Made by developers for developers._
 Virtual Reality is supported, with both Muti Pass and Single Pass Instanced.
 
 ## Limitations
-* Screen-Space based, therefore can only interact with visible objects. Fading 
+* Screen-Space based, therefore can only interact with visible objects.
 
 ## 👋 Support and Contact
 If you encounter any issues or have questions, we are happy to help via
