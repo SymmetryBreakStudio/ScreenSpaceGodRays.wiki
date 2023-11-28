@@ -2,10 +2,16 @@
 Increase the ``Highlight Softness`` inside the ``Light Source`` component. Especially values close to 0.0 may cause this issues. This will make the light appear broader and more dimmed.
 
 ## Steping artefacts
-Increase the amount of beam samples or iterations inside the Volumetric Light Rendering Feature. Alternativly, reduce the ``Range`` on the indivuall Light Source.
+![grafik](https://github.com/SymmetryBreakStudio/ScreenSpaceGodRays/assets/18037091/9a4f908f-01b2-4564-b2e7-88f52490cfbe)
+
+* Increase the amount of beam samples or iterations inside the Volumetric Light Rendering Feature. 
+* Reduce the ``Range`` on the indivuall Light Source.
 
 ## Flickering beams
-Enable ``High Quality Filtering`` inside the Rendering Feature or increase the ``Resolution Scale``. 
+![ssgr_flickering_light](https://github.com/SymmetryBreakStudio/ScreenSpaceGodRays/assets/18037091/dd443da5-7102-497a-a2ff-07427cb7fcf4)
+
+* Enable ``Reduce Flickering`` inside the Rendering Feature.
+* Increase the ``Resolution Scale`` inside the Rendering Feature. 
 
 Note that if you use 2D Sprites, they likely have no Mip-Mapping enabled which can cause severe flickering. Either enabled it inside the sprites import settings or add the sprite to an [Unity Sprite Atlas](https://docs.unity3d.com/Manual/class-SpriteAtlas.html) (which we genreally recommended), with Mip-Mapping enabled.
 
