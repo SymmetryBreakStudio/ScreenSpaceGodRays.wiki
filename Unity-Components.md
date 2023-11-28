@@ -1,13 +1,14 @@
+*This is a auto-generated listing of all tooltips used within this asset* 
 
-## Volumetric Light Source
+## Light Source
 
 ### Common
  * `Color`: The color that is used for the light. Adjust the intensity to adjust the light range.
- * `Highlight Softness`: How much the highlight is allowed to be bright beyond 100% of the chosen Color. Use this to control the attenuation or falloff of the light. A value of 0.0 is the closest to be physically plausibly, but might introduce light leaking (with higher softness values) or unwanted firefly artefacts.
+ * `Highlight Softness`: How much the highlight is allowed to be bright beyond 100% of the chosen Color. Use this to control the attenuation or falloff of the light. A value of 0.0 is the closest to be physically plausibly, but might introduce light leaking trough objects (with higher softness values) or unwanted firefly artefacts.
  * `Beam Softness`: How strongly the rays get softer, the further away they are from the light source. This is similar to shadow mapping terms like penumbra or percentage-closer.
 
 ### 2D specific
- * `Maximal Depth`: At what depth the light should be composited back in to the scene. This setting only usefully in 2D and should be 0.0 for 3D.
+ * `Maximal Depth`: At what depth the light should be composited back in to the scene. This setting only usefully in 2D Mode and should be 0.0 for 3D.
 
 ### Masking
  * `Masking Renderer`: If set, will use the renderer as the color source, as if it was an projection.Note that this will have a slightly worse performance.
@@ -17,7 +18,7 @@
  * `Projection Offset`: Offset of the light origin. Compared to just moving the light source, this won't affect the attenuation. Use this to simulate moving spotlights or a moving light behind a translucent material.
  * `Range`: How far the rays reach into the scene.
 
-## Volumetric Light Render Feature
+## Screen Space God Ray Render Feature
 
 ### Common
  * `Enable 2 D Mode`: Will use Z-Testing when drawing the final lights into the scene. For more control over compositing, this should be enabled for 2D scenarios, but disabled for 3D, since it will cause visual artefacts. 
@@ -43,4 +44,8 @@
 ### In-Depth Resources
  * `Volumetric Material`: The material that contains the passes that are used for the computation of each light.
  * `Depth Shader Material`: The material that is used for the (2D) depth pre-pass.
+
+## Clone Mesh And Material
+ * `Source Mesh Filter`: (Required) The source mesh filter to clone from.
+ * `Source Mesh Renderer`: (Required) The source mesh renderer to clone from.
 
