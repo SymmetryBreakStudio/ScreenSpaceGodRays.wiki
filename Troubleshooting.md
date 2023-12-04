@@ -1,13 +1,13 @@
-## Firefly artefacts
+# Firefly artefacts
 Increase the ``Highlight Softness`` inside the ``Light Source`` component. Especially values close to 0.0 may cause this issues. This will make the light appear broader and more dimmed.
 
-## Steping artefacts
+# Steping artefacts
 ![grafik](https://github.com/SymmetryBreakStudio/ScreenSpaceGodRays/assets/18037091/9a4f908f-01b2-4564-b2e7-88f52490cfbe)
 
 * Increase the amount of beam samples or iterations inside the Volumetric Light Rendering Feature. 
 * Reduce the ``Range`` on the indivuall Light Source.
 
-## Flickering beams
+# Flickering beams
 ![ssgr_flickering_light](https://github.com/SymmetryBreakStudio/ScreenSpaceGodRays/assets/18037091/dd443da5-7102-497a-a2ff-07427cb7fcf4)
 
 * Enable ``Reduce Flickering`` inside the Rendering Feature.
@@ -23,10 +23,13 @@ First, make sure that the performance issues is actually caused by this asset. Y
 2. Reduce the ``Resolution Scale`` inside the Volumetric Light Rendering Feature.
 3. Reduce the amount of ``Blurring Passes`` and/or samples inside the Rendering Feature.
 
-## No shadows on transparent objects
+# No shadows on transparent objects
 * Make sure that the ``2D Depth Pre-Pass`` is enabled and is targeting the correct layers. 
 * Make sure ``Depth Priming Mode`` in the ``Universal Render Data`` is set to ``Disabled``.
 
 If this doesn't resolve the issue, read below.
-### For Custom Shaders (for example Spine)
+## For Custom Shaders (for example Spine)
 Unfortunatly, this effect doesn't work out-of-the-box with some custom shaders. The issue is that Unity, for unknown reasons, doesn't set the ``_MainTex`` parameter during the execution of the depth pre-pass. You may need to use the ``Mirror Mesh And Material`` Component/Script to create a mirror of that particualar game object, but with your custom shader in place.
+
+# My issue is not listed here
+Please open an issue or send us an mail at support@symmetrybreak.com.
