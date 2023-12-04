@@ -14,6 +14,7 @@ _Made by developers for developers._
 * Support for texture based light sources
 * Optional features for reducing flickering and banding artefacts
 * No limitiations of count or position.
+* No reprojection or other temporal techniques.
 * Scalable across multiple platforms via many quality settings.
 * First-Class support for 2D, 3D and VR.
 * Fully commtented source code included
