@@ -9,9 +9,11 @@ _Made by developers for developers._
 
 ## Features
 
+
 * Variable softening of light rays
 * Support for texture based light sources
 * Optional features for reducing flickering and banding artefacts
+* No limitiations of count or position.
 * Various scalability features, such as resolution scale, customizable sample count or reduced light range
 * First-Class support for 2D, 3D and VR.
 * Full source code included
