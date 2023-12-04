@@ -16,7 +16,7 @@ _Made by developers for developers._
 * No limitiations of count or position.
 * Scalable across multiple platforms via many quality settings.
 * First-Class support for 2D, 3D and VR.
-* Full source code included
+* Fully commtented source code included
 
 ## ⚙️ Software Requirements
 * Unity 2021.3 LTS+
