@@ -14,7 +14,7 @@ _Made by developers for developers._
 * Support for texture based light sources
 * Optional features for reducing flickering and banding artefacts
 * No limitiations of count or position.
-* Various scalability features, such as resolution scale, customizable sample count or reduced light range
+* Scalable across multiple platforms via many quality settings.
 * First-Class support for 2D, 3D and VR.
 * Full source code included
 
