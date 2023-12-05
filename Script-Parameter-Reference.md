@@ -8,7 +8,7 @@
  * `Beam Softness`: How strongly the rays get softer, the further away they are from the light source. This is similar to shadow mapping terms like penumbra or percentage-closer.
 
 ### 2D specific
- * `Maximal Depth`: At what depth the light should be composited back in to the scene. This setting only usefully in 2D Mode and should be 0.0 for 3D.
+ * `Maximal Depth`: At what depth the light should be composited back in to the scene. This setting is only useful in 2D Mode and should be 0.0 for 3D.
 
 ### Masking
  * `Masking Renderer`: If set, will use the renderer as the color source, as if it was an projection.Note that this will have a slightly worse performance.
