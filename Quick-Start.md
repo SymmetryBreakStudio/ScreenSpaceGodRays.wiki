@@ -12,6 +12,7 @@ Additionaly, ensure that the following checkboxes are set:
 1. ``(Common) Enable 2D Mode``
 1. ``(Common) Fade Towards Screen Edge``
 1. ``(Depth Pre-Pass) Enable``
+
 You're now ready to go!
 
 # Placing a Light
