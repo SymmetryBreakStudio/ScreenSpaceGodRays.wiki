@@ -13,7 +13,7 @@ Increase the ``Highlight Softness`` inside the ``Light Source`` component. Espec
 * Enable ``Reduce Flickering`` inside the Rendering Feature.
 * Increase the ``Resolution Scale`` inside the Rendering Feature. 
 
-Note that if you use 2D Sprites, they likely have no Mip-Mapping enabled which can cause severe flickering. Either enabled it inside the sprites import settings or add the sprite to an [Unity Sprite Atlas](https://docs.unity3d.com/Manual/class-SpriteAtlas.html) (which we generally recommended), with Mip-Mapping enabled.
+Note that if you use 2D Sprites, they likely have no Mip-Mapping enabled which can cause severe flickering. Either enable it inside the sprites import settings, or add the sprite to an [Unity Sprite Atlas](https://docs.unity3d.com/Manual/class-SpriteAtlas.html) (which we generally recommended), with Mip-Mapping enabled.
 
 ## Performance Issues
 > The performance of this asset is generally dependent on the amount of pixels the GPU has to calculate. That includes the intenal resolution, the amount of iterations and samples, as well as the rendered area of an light on the screen.
