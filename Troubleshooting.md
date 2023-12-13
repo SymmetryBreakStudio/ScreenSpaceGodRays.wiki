@@ -35,4 +35,4 @@ If this doesn't resolve the issue, read below.
 Unfortunatly, this effect doesn't work out-of-the-box with some custom shaders. The issue is that Unity, for unknown reasons, doesn't set the ``_MainTex`` parameter during the execution of the depth pre-pass. You may need to use the ``Mirror Mesh And Material`` Component/Script to create a mirror of that particualar game object, but with your custom shader in place.
 
 # My Issue Is Not Listed Here/I Need Further Help
-Please open an issue or send us an email at support@symmetrybreak.com.
+Please [open an issue](https://github.com/SymmetryBreakStudio/ScreenSpaceGodRays/issues) or send us an email at support@symmetrybreak.com.
