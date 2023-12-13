@@ -37,6 +37,7 @@ Virtual Reality is supported, with both Multi Pass and Single Pass Instanced ren
 
 ## Limitations
 * Screen-space based, therefore can only interact with visible objects.
+* Doesn't support semi-transparent surfaces, it's either pass or block.
 
 ## 👋 Support and Contact
 
