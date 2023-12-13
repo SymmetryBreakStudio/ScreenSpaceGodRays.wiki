@@ -31,7 +31,7 @@ If you've determined this asset to be the source of performance issues, follow t
 
 If this doesn't resolve the issue, read below.
 
-## For Custom Shaders (for example Spine)
+## No Shadows With Custom Shaders Or Mesh Renderers (for example Spine)
 Unfortunatly, this effect doesn't work out-of-the-box with some custom shaders. The issue is that Unity, for unknown reasons, doesn't set the ``_MainTex`` parameter during the execution of the depth pre-pass. You may need to use the ``Mirror Mesh And Material`` Component/Script to create a mirror of that particualar game object, but with your custom shader in place.
 
 # My Issue Is Not Listed Here/I Need Further Help
