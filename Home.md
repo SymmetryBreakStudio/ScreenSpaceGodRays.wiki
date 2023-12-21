@@ -18,11 +18,11 @@ _Made by developers for developers._
 * First-class support for 2D, 3D and VR
 * Fully commtented source code included
 
-## ⚙️ Software Requirements
+## Software Requirements
 * Unity 2021.3 LTS+
 * URP 10.+
 
-## 🎮 Supported Platforms
+## Supported Platforms
 
 * Standalone (Windows, MacOS, Linux)
 * WebGL 2.0 
@@ -39,7 +39,7 @@ Virtual Reality is supported, with both Multi Pass and Single Pass Instanced ren
 * Screen-space based, therefore can only interact with visible objects.
 * Doesn't support semi-transparent surfaces, it's either pass or block.
 
-## 👋 Support and Contact
+## Support and Contact
 
 If you encounter any issues or have questions, we are happy to help via
 * Discord: https://discord.gg/Q4RSJuUT
