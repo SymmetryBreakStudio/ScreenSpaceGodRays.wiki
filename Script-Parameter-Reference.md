@@ -13,7 +13,7 @@
  * `Masking Renderer`: If set, will use the renderer as the color source, as if it were a projection.Note that this will slightly decrease performance.
  * `Fill Intensity`: Controls how much fill light is used. Might need to be set to 0 when using a Masking Renderer.
 
-### 2D specific
+### 2D-Specific
  * `Maximal Depth`: At what depth the light should be composited back in to the scene. This setting is only useful in 2D Mode and should be 0.0 for 3D.
 
 ### Advanced
@@ -31,11 +31,11 @@
  * `Compose Lights In Scaled Res`: Will compose all lights in a lower scaled render target before composing to the camera. Can increase performance, especially if many lights are drawn on top of each other and the resolution scale is low. If only a few lights are visible however, this might be counter productive.Doesn't work with 2D Mode. (Because that requires the camera depth-buffer, but downscaled.) 
 
 ### 2D
- * `Enable 2 D Mode`: Will use Z-Testing when drawing lights into the scene. For more control over compositing, this should be enabled for 2D, but disabled for 3D, since it will cause visual artefacts. 
+ * `Enable 2D Mode`: Will use Z-Testing when drawing lights into the scene. For more control over compositing, this should be enabled for 2D, but disabled for 3D, since it will cause visual artefacts. 
  * `Depth Pre Pass Enabled`: Enables a render pass that draws all objects in the scene with their depth only. (As a side-effect, in 2D this will improve performance on many platforms, because the GPU can skip occluded pixels.)Since this asset uses the depth buffer to calculate shadows, you should only disable this feature if you are in 3D or populating the depth buffer otherwise.
  * `Depth Pre Pass Layer Mask`: Which objects are considered for the depth buffer. Objects not drawn into this buffer will not cast shadows.
 
-### In-depth settings
+### In-Depth settings
  * `Blurring Passes`: How often the blurring process is repeated. Higher values will lead to more smearing, but also use fewer beam and diffusion samples, allowing for better performance. Medium GPU performance impact.
  * `Softness Iterations`: How many additional iterations the blurring uses for diffusion/penumbra. Higher values will make the light rays softer (if the penumbra setting is used), but more demanding. Note that the amount of samples per pass is SoftnessIterations * BeamSamples. High GPU performance impact.
  * `Beam Samples`: How many samples the blurring uses. Higher values lead to smoother gradients along the light rays, but are more demanding. Medium GPU performance impact.
@@ -55,6 +55,6 @@
  * `Reference Light`: (Required) The light to reference from.
  * `Distance`: How far the light should be placed from the origin of the scene. This should be a reasonably high value, but not higher than the main camera's far clipping plane.
 
-## Mesh Renderer 2 D Workaround
+## Mesh Renderer 2D Workaround
  * `Source Mesh Filter`: (Required) The source mesh filter to clone from.
  * `Source Mesh Renderer`: (Required) The source mesh renderer to clone from.
