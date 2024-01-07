@@ -10,7 +10,7 @@
  * `Fade Towards Screen Edge`: If enabled, the lights will lose intensity towards the screen edge. Use this to prevent the abrupt disappearance of lights when occluding objects go off-screen.
 
 ### Custom Mask
- * `Masking Renderer`: If set, will use the renderer as the color source, as if it were a projection.Note that this will slightly decrease performance.
+ * `Masking Renderer`: If set, will use the renderer as the color source, as if it were a projection. Note that this will slightly decrease performance.
  * `Fill Intensity`: Controls how much fill light is used. Might need to be set to 0 when using a Masking Renderer.
 
 ### 2D-Specific
