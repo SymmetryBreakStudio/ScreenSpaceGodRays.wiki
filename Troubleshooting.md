@@ -28,6 +28,7 @@ If you've determined this asset to be the source of performance issues, follow t
 3. Reduce the amount of ``Blurring Passes`` and/or samples inside the Rendering Feature.
 
 # Light shines trough objects
+![grafik](https://github.com/SymmetryBreakStudio/ScreenSpaceGodRays/assets/18037091/73e198f9-c1f7-4e61-b615-509e81299b26)
 > SSGR relies on the depth buffer. Issues therefore are releated to the depth buffer not representing the scene accuratly or missing entirely due to misconfiguration or bugs.
 
 ## For opaque objects
@@ -37,9 +38,7 @@ If you've determined this asset to be the source of performance issues, follow t
 ## For transparent objects
 * Make sure that the ``2D Depth Pre-Pass`` is enabled and is targeting the correct layers. 
 * Make sure that ``Depth Priming Mode`` in the ``Universal Render Data`` is set to ``Disabled``.
-* Currently, there is a bug that some shaders (like ``Universal Render Pipeline/Unlit``) will not be "picked up" by our depth-pre-pass. In that case, you have workaround the issue by creating a copy of the material that has ``Surface Type`` set to ``Opaque``. This is done in the ``Example3D`` scene on the ``Clouds``.
-
-If this doesn't resolve the issue, read below.
+* Currently, there is a bug that some shaders (like ``Universal Render Pipeline/Unlit``) will not be "picked up" by our depth-pre-pass. In that case, you have workaround the issue by creating a copy of the material that has ``Surface Type`` set to ``Opaque``. This is done in the ``Example3D`` scene on the ``Clouds``. A more advanced soloution can be found below.
 
 ## No Shadows With Custom Shaders Or Mesh Renderers (for example Spine)
 Unfortunatly, this effect doesn't work out-of-the-box with some custom shaders. The issue is that Unity, for unknown reasons, doesn't set the ``_MainTex`` parameter during the execution of the depth pre-pass. You may need to use the ``Mirror Mesh And Material`` Component/Script to create a mirror of that particualar game object, but with your custom shader in place that writes to the depth buffer.
