@@ -21,7 +21,7 @@
  * `Additional Light Pruning`: By how much, additional to the global setting, the light should be reduced in range. Very useful for masked lights, since their reach is often smaller than rendered. Increasing the pruning mostly improves performance without any visual difference.
  * `Extra Beam Samples`: How many additional samples should be used to reduce stepping artefacts for individual lights.
 
-# Screen Space God Ray Render Feature
+# Screen Space God Rays Render Feature
 
 ## Common
  * `Light Range Prune`: At what level of brightness the light is considered fully dark. Higher values will reduce the range of lights, increasing performance. A value of 0.0 however equals physically correct behaviour, at maximal GPU cost. <i>Medium performance impact.</i>
@@ -55,7 +55,7 @@
  * `Reference Light`: (Required) The light to reference from.
  * `Distance`: How far the light should be placed from the origin of the scene. This should be a reasonably high value, but not higher than the main camera's far clipping plane.
 
-# Mesh Renderer 2 D Workaround
+# Mesh And Material Cloner
  * `Source Mesh Filter`: (Required) The source mesh filter to clone from.
  * `Source Mesh Renderer`: (Required) The source mesh renderer to clone from.
 
