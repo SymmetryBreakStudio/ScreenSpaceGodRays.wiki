@@ -1,0 +1,1 @@
+# **[For the most recent version, please refere to the online Wiki.](https://github.com/SymmetryBreakStudio/ScreenSpaceGodRays/wiki)**
