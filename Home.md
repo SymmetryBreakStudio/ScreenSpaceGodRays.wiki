@@ -1,4 +1,4 @@
-This is the online wiki for Screen Space God Rays.
+This is the online wiki for [Screen Space God Rays](https://u3d.as/3cqA).
 
 ## Support and Contact
 
