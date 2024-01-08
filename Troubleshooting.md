@@ -12,6 +12,7 @@ Increase the ``Highlight Softness`` inside the ``Light Source`` component. Espec
 
 * Enable ``Reduce Flickering`` inside the Rendering Feature.
 * Increase the ``Resolution Scale`` inside the Rendering Feature. 
+* Increase the ``Beam Softness`` on the God Ray Light Source. 
 
 Note that if you use 2D Sprites, they likely have no Mip-Mapping enabled which can cause severe flickering. Either enable it inside the sprite's import settings, or add the sprite to an [Unity Sprite Atlas](https://docs.unity3d.com/Manual/class-SpriteAtlas.html) (which we generally recommended), with Mip-Mapping enabled.
 
