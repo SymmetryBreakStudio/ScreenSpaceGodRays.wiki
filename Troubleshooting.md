@@ -28,7 +28,7 @@ If you've determined this asset to be the source of performance issues, follow t
 3. Reduce the amount of ``Blurring Passes`` and/or samples inside the Rendering Feature.
 
 # Light shines trough objects
-![grafik](https://github.com/SymmetryBreakStudio/ScreenSpaceGodRays/assets/18037091/73e198f9-c1f7-4e61-b615-509e81299b26)
+![grafik](https://github.com/SymmetryBreakStudio/ScreenSpaceGodRays/assets/18037091/f904b823-42d6-433a-aae9-cb137f734a25)
 > SSGR relies on the depth buffer. Issues therefore are releated to the depth buffer not representing the scene accuratly or missing entirely due to misconfiguration or bugs.
 
 ## For opaque objects
