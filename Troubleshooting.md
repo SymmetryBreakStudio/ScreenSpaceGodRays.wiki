@@ -21,7 +21,7 @@ Note that if you use 2D Sprites, they likely have no Mip-Mapping enabled which c
 First, make sure that the performance issues are actually caused by this asset. You can do so by using the [Unity Profiler](https://docs.unity3d.com/Manual/Profiler.html). 
 
 If you've determined this asset to be the source of performance issues, follow these steps:
-1. Increase the ``Screen Area Reducion Bias`` for individual light sources, until they appear visibly cut off. The higher the value, the smaller the area of the light is on screen. Especially for light sources with masking, this value can be set to a higher amount.
+1. Increase the ``Additional Light Pruning`` for individual light sources, until they appear visibly cut off. The higher the value, the smaller the area of the light is on screen. Especially for light sources with masking, this value can be set to a higher amount.
 2. Reduce the ``Resolution Scale`` inside the Volumetric Light Rendering Feature.
 3. Reduce the amount of ``Blurring Passes`` and/or samples inside the Rendering Feature.
 
