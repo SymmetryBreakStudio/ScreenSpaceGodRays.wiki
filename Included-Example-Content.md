@@ -1,0 +1,1 @@
+A 2D and 3D example scene is included under the ``/Example`` folder. This is also the source for the WebGL demo. **Note that all examples were build with the Unity 2022 LTS version, and will look different with 2021 LTS.**
