@@ -1,4 +1,5 @@
 # Firefly Artefacts
+
 Increase the ``Highlight Softness`` inside the ``Light Source`` component. Especially values close to 0.0 may cause these issues. This will make the light appear broader and more dimmed.
 
 # Stepping Artefacts
@@ -26,14 +27,22 @@ If you've determined this asset to be the source of performance issues, follow t
 2. Reduce the ``Resolution Scale`` inside the Volumetric Light Rendering Feature.
 3. Reduce the amount of ``Blurring Passes`` and/or samples inside the Rendering Feature.
 
-# No Shadows on Transparent Objects
+# Light shines trough objects
+> SSGR relies on the depth buffer. Issues therefore are releated to the depth buffer not representing the scene accuratly or missing entirely due to misconfiguration or bugs.
+
+## For opaque objects
+* With Unity 2021.3 LTS (and its version of the URP), there seems to be a bug that the depth buffer is not passed to the internal rendering pass of SSGR. As a workaround, set the ``Depth-Priming-Mode`` to ``Auto`` or ``Forced``.
+* If the issues persist, please create an issue or get in contact with us otherwise.
+
+## For transparent objects
 * Make sure that the ``2D Depth Pre-Pass`` is enabled and is targeting the correct layers. 
 * Make sure that ``Depth Priming Mode`` in the ``Universal Render Data`` is set to ``Disabled``.
+* Currently, there is a bug that some shaders (like ``Universal Render Pipeline/Unlit``) will not be "picked up" by our depth-pre-pass. In that case, you have workaround the issue by creating a copy of the material that has ``Surface Type`` set to ``Opaque``. This is done in the ``Example3D`` scene on the ``Clouds``.
 
 If this doesn't resolve the issue, read below.
 
 ## No Shadows With Custom Shaders Or Mesh Renderers (for example Spine)
-Unfortunatly, this effect doesn't work out-of-the-box with some custom shaders. The issue is that Unity, for unknown reasons, doesn't set the ``_MainTex`` parameter during the execution of the depth pre-pass. You may need to use the ``Mirror Mesh And Material`` Component/Script to create a mirror of that particualar game object, but with your custom shader in place.
+Unfortunatly, this effect doesn't work out-of-the-box with some custom shaders. The issue is that Unity, for unknown reasons, doesn't set the ``_MainTex`` parameter during the execution of the depth pre-pass. You may need to use the ``Mirror Mesh And Material`` Component/Script to create a mirror of that particualar game object, but with your custom shader in place that writes to the depth buffer.
 
 # My Issue Is Not Listed Here/I Need Further Help
 Please [open an issue](https://github.com/SymmetryBreakStudio/ScreenSpaceGodRays/issues) or send us an email at support@symmetrybreak.com.
