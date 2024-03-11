@@ -1,1 +1,1 @@
-A 2D and 3D example scene is included under the ``/Example`` folder. This is also the source for the WebGL demo. 
+A 2D and 3D example scene is included under the ``/Example`` folder. This is also the source for the WebGL demo on [itch.io](https://symmetrybreak.itch.io/ssgr-demo).
