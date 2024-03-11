@@ -3,6 +3,6 @@ This is the wiki for [Screen Space God Rays](https://u3d.as/3cqA). Check the sid
 ## Support and Contact
 
 If you encounter any issues or have questions, we are happy to help via
-* Discord: https://discord.gg/Q4RSJuUT
+* Discord: https://discord.gg/RgJxqkNYqR
 * GitHub: https://github.com/SymmetryBreakStudio/ScreenSpaceGodRays
 * Email: support@symmetrybreak.com 
