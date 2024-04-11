@@ -6,7 +6,9 @@
 > 1. Open the Project Settings Window (Edit -> Project Settings).
 > 2. Click on Graphics and double-click on the ``Scriptable Renderer Pipeline Settings`` so that the Unity Inspector focuses the asset.
 > 3. Inside the Scriptable Renderer Asset, double-click on the first item in the ``Renderer List``.
-3. For 2D only: click "Setup for 2D".
+### For 2D-only:
+3. Make sure you are using the URP 2D Renderer. 
+4. Click "Setup for 2D".
 
 Done!
 
