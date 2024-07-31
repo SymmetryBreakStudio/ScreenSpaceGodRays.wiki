@@ -4,7 +4,7 @@
 
 ## Common
  * `Color`: The color that is used for the light. Adjust the intensity to adjust the light range.
- * `Highlight Softness`: How much the highlight is allowed to be bright beyond 100% of the chosen color. Use this to control the attenuation or falloff of the light.A value of 0.0 is the closest to be physically plausible, but might introduce firefly artefacts or light leaking through objects (at higher softness values).
+ * `Highlight Softness`: How much the highlight is allowed to be bright beyond 100% of the chosen color. Use this to control the attenuation or falloff of the light.A value of 0.0 is the closest to be physically plausible, but might introduce firefly artifacts or light leaking through objects (at higher softness values).
  * `Beam Softness`: How strongly the rays are softened. 
  * `Blur Range`: How far the rays reach into the scene.
  * `Fade Towards Screen Edge`: If enabled, the lights will lose intensity towards the screen edge. Use this to prevent the abrupt disappearance of lights when occluding objects go off-screen.
@@ -24,10 +24,10 @@
 # Screen Space God Rays Render Feature
 
 ## Common
- * `Light Range Prune`: At what level of brightness the light is considered fully dark. Higher values will reduce the range of lights, increasing performance. A value of 0.0 however equals physically correct behaviour, at maximal GPU cost. <i>Medium performance impact.</i>
+ * `Light Range Prune`: At what level of brightness the light is considered fully dark. Higher values will reduce the range of lights, increasing performance. A value of 0.0 however equals physically correct behaviour, at maximal GPU cost. Medium performance impact.
  * `High Quality Filtering`: Reduce the amount of shimmering and flickering by applying a bicubic filtering when downsampling. These issues may be introduced by features that are too small, especially at edges or when using a custom mask.
- * `High Color Precision`: Will use 16-bits per pixel (instead of 8-bit) for uniform colored lights, to reduce banding artifacts in certain lighting conditions. Doesn't affect lights with customs masks, as they will always use more than 10-bits per channel (R11G11B10). <i>Low GPU Performance impact.</i>
- * `Resolution Scale`: How detailed/sharp light rays are rendered. The higher, the sharper, but also more demanding the light rays will be. <i>High GPU performance impact.</i>
+ * `High Color Precision`: Will use 16-bits per pixel (instead of 8-bit) for uniform colored lights, to reduce banding artifacts in certain lighting conditions. Doesn't affect lights with customs masks, as they will always use more than 10-bits per channel (R11G11B10). Low GPU Performance impact.
+ * `Resolution Scale`: How detailed/sharp light rays are rendered. The higher, the sharper, but also more demanding the light rays will be. High GPU performance impact.
 
 ## 2D
  * `Enable 2 D Mode`: Will use Z-Testing when drawing lights into the scene. For more control over compositing, this should be enabled for 2D, but disabled for 3D, since it will cause visual artefacts. 
@@ -35,9 +35,9 @@
  * `Depth Pre Pass Layer Mask`: Which objects are considered for the depth buffer. Objects not drawn into this buffer will not cast shadows.
 
 ## In-depth settings
- * `Blurring Passes`: How often the blurring process is repeated. Higher values will lead to more smearing, but also use fewer beam and diffusion samples, allowing for better performance. <i>Medium GPU performance impact.</i>
- * `Softness Iterations`: How many additional iterations the blurring uses for diffusion/penumbra. Higher values will make the light rays softer (if the penumbra setting is used), but more demanding. Note that the amount of samples per pass is SoftnessIterations * BeamSamples. <i>High GPU performance impact.</i>
- * `Beam Samples`: How many samples the blurring uses. Higher values lead to smoother gradients along the light rays, but are more demanding. <i>Medium GPU performance impact.</i>
+ * `Blurring Passes`: How often the blurring process is repeated. Higher values will lead to more smearing, but also use fewer beam and diffusion samples, allowing for better performance. Medium GPU performance impact.
+ * `Penumbra Passes`: How many additional iterations the blurring uses for diffusion/penumbra. Higher values will make the light rays softer (if the penumbra setting is used), but more demanding. Note that the amount of samples per pass is Penumbra-Passes * BeamSamples. High GPU performance impact.
+ * `Beam Samples`: How many samples the blurring uses. Higher values lead to smoother gradients along the light rays, but are more demanding. Medium GPU performance impact.
  * `Render Pass Event`: At which stage in the rendering process the light rays are composited into the screen.
 
 ## In-Depth Resources
