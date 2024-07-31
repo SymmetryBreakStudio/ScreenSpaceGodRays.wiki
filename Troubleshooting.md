@@ -3,7 +3,7 @@
 > SSGR relies on the depth buffer. This issue is therefore caused by the depth buffer not representing the scene accurately or missing entirely due to misconfiguration or bugs.
 
 ## For Opaque Objects
-* With Unity 2021.3 LTS (and its version of the URP), there seems to be a bug that the depth buffer is not passed to the internal rendering pass of SSGR. As a workaround, set the ``Depth-Priming-Mode`` to ``Auto`` or ``Forced``.
+* With Unity 2021.3 LTS (and its version of the URP), there seems to be a bug that the depth buffer is not passed to the internal rendering pass of SSGR. As a workaround, set the ``Depth-Priming-Mode`` to ``Forced``.
 * If the issues persist, please create a Github issue or get in contact with us otherwise.
 
 ## For Transparent Objects
