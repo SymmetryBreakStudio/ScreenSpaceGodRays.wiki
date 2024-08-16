@@ -11,8 +11,26 @@
 * Make sure that the ``2D Depth Pre-Pass`` is enabled and is targeting the correct layers. 
 * Make sure that ``Depth Priming Mode`` in the ``Universal Render Data`` is set to ``Disabled``.
 * For Spine: you may need to use the ``Mesh And Material Cloner`` script to mirror the skeleton mesh to a different game object, but with a material in place that is opaque.
+
 ### For both 2D and 3D mode
 * Objects in 3D that are transparent do not write to the depth-buffer, therefore are not "visible" to the SSGR. If you're using transparent objects, you have to work around by creating a copy of the material that has ``Surface Type`` set to ``Opaque``. This is done in the ``Example3D`` scene on the ``Clouds``. 
+
+### Notes On Custom Shaders & Unity Shader Graph
+
+SSGR is fine with any type of shader, as long as it writes into the depth buffer. 
+
+This is not the case if you are using Shader Graph together with the ``Sprite Lit``, ``Sprite Unlit`` and ``Sprite Custom Lit`` template. Unfortunately, Shader Graph does not expose the approiate flag (``ZWrite On``). **Therefore, do not recomend using Shader Graph.** 
+
+If you are still able to switch, we recommend something like [Amplify Shader Editor](https://assetstore.unity.com/packages/tools/visual-scripting/amplify-shader-editor-68570) or any other editor which gives you control over the ``ZWrite`` flag. 
+
+If your shaders are already finsihed, you still have the ability to change the ZWrite flag, at the cost of huge iteration overhead:
+1. Locate and select the shader graph you want fix.
+2. In the Inspector, click "View Generated Shader". A new window with your default IDE will open. 
+3. Copy all code and paste it into a new file.
+4. Alter the internal name of the shader slighty (the very first line ``Shader "Shader Graph/My Shader"`` to something like ``Shader "Shader Graph/My Shader ZWrite fix"``) to avoid name conflicts.
+5. Replace all instances of ``ZWrite Off`` with``ZWrite On``
+6. Replace all materials that use the old shader with the one.
+
 
 # Stepping Artefacts
 ![grafik](https://github.com/SymmetryBreakStudio/ScreenSpaceGodRays/assets/18037091/9a4f908f-01b2-4564-b2e7-88f52490cfbe)
