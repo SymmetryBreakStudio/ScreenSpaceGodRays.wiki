@@ -19,20 +19,20 @@
 
 SSGR is fine with any type of shader, as long as it writes into the depth buffer. 
 
-This is not the case if you are using Shader Graph together with the ``Sprite Lit``, ``Sprite Unlit`` and ``Sprite Custom Lit`` template. Unfortunately, Shader Graph does not expose the approiate flag (``ZWrite On``). **Therefore, do not recomend using Shader Graph.** 
+This is not the case if you are using Shader Graph together with the ``Sprite Lit``, ``Sprite Unlit`` and ``Sprite Custom Lit`` template. Unfortunately, Shader Graph does not expose the appropriate flag (``ZWrite On``). **Therefore, we do not recommend using Shader Graph.** 
 
 If you are still able to switch, we recommend something like [Amplify Shader Editor](https://assetstore.unity.com/packages/tools/visual-scripting/amplify-shader-editor-68570) or any other editor which gives you control over the ``ZWrite`` flag. 
 
-If your shaders are already finsihed, you still have the ability to change the ZWrite flag, at the cost of huge iteration overhead:
+If your shaders are already generated, you still have the ability to change the ZWrite flag, at the cost of huge iteration overhead:
 1. Locate and select the shader graph you want fix.
 2. In the Inspector, click "View Generated Shader". A new window with your default IDE will open. 
 3. Copy all code and paste it into a new file.
 4. Alter the internal name of the shader slighty (the very first line ``Shader "Shader Graph/My Shader"`` to something like ``Shader "Shader Graph/My Shader ZWrite fix"``) to avoid name conflicts.
 5. Replace all instances of ``ZWrite Off`` with``ZWrite On``
-6. Replace all materials that use the old shader with the one.
+6. Replace all materials that use the old shader with the new one.
 
 
-# Stepping Artefacts
+# Stepping Artifacts
 ![grafik](https://github.com/SymmetryBreakStudio/ScreenSpaceGodRays/assets/18037091/9a4f908f-01b2-4564-b2e7-88f52490cfbe)
 
 * Increase ``Beam Samples`` or ``Softness Iterations`` inside the Volumetric Light Rendering Feature. 
@@ -48,7 +48,7 @@ If your shaders are already finsihed, you still have the ability to change the Z
 Note that if you use 2D Sprites, they likely have no Mip-Mapping enabled which can cause severe flickering. Either enable it inside the sprite's import settings, or add the sprite to a [Unity Sprite Atlas](https://docs.unity3d.com/Manual/class-SpriteAtlas.html) (which we generally recommended), with Mip-Mapping enabled.
 
 # Performance Issues
-> The performance of this asset is generally dependent on the amount of pixels the GPU has to calculate. That includes the intenal resolution, the amount of iterations and samples, as well as the rendered area of a light on the screen.
+> The performance of this asset is generally dependent on the amount of pixels the GPU has to calculate. That includes the internal resolution, the amount of iterations and samples, as well as the rendered area of a light on the screen.
 
 First, make sure that the performance issues are actually caused by this asset. You can do so by using the [Unity Profiler](https://docs.unity3d.com/Manual/Profiler.html). 
 
